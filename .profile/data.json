@@ -1,5 +1,5 @@
 {
- "key": "cd99cc22",
+ "key": "c464beb8",
  "stars": 0,
  "contributions": 297,
  "repos": 3,
@@ -105,9 +105,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
