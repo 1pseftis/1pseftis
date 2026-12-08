@@ -1,17 +1,17 @@
 {
- "key": "36ec4ae9",
+ "key": "24fec83d",
  "stars": 0,
- "contributions": 313,
+ "contributions": 326,
  "repos": 3,
  "followers": 1,
  "languages": [
   [
    "TypeScript",
-   3588743
+   3556786
   ],
   [
    "JavaScript",
-   2893956
+   2908756
   ],
   [
    "C#",
@@ -110,9 +110,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
