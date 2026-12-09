@@ -1,8 +1,8 @@
 {
- "key": "217339a6",
+ "key": "1f544f03",
  "stars": 0,
  "contributions": 332,
- "repos": 3,
+ "repos": 2,
  "followers": 1,
  "languages": [
   [
@@ -115,9 +115,13 @@
    {
     "c": 19,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -149,15 +153,6 @@
     "config",
     "github-config"
    ]
-  },
-  {
-   "name": "FaceitAC-downloads",
-   "url": "https://github.com/1pseftis/FaceitAC-downloads",
-   "text": "Downloads",
-   "fork": false,
-   "stars": 0,
-   "language": "PowerShell",
-   "topics": []
   }
  ]
 }
