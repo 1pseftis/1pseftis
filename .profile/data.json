@@ -1,5 +1,5 @@
 {
- "key": "9ffdf4ee",
+ "key": "13efe8af",
  "stars": 0,
  "contributions": 388,
  "repos": 2,
@@ -130,9 +130,13 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
